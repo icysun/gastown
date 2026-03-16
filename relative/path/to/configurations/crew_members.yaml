@@ -1,0 +1,6 @@
+# Crew member configurations
+crew_members:
+  - name: "John Doe"
+    role: "foreman"
+  - name: "Jane Smith"
+    role: "member"
